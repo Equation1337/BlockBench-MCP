@@ -1,0 +1,18 @@
+node_modules/
+.runtime/
+.runtime-*/
+models/
+*.log
+
+# Local settings and generated models
+.env
+.env.*
+!.env.example
+.npmrc
+.codex/
+*.bbmodel
+*.glb
+*.gltf
+*.tmp
+.DS_Store
+Thumbs.db
